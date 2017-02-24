@@ -84,7 +84,7 @@ pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptions
                 tvOptions.setText(tx);
             }
         })
-               /* .setSubmitText("sure")
+                .setSubmitText("sure")
                 .setCancelText("cancel")
                 .setTitleText("title")
                 .setSubCalSize(18)
@@ -99,7 +99,7 @@ pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptions
                 .setLabels("province", "city", "district")
                 .setCyclic(false, false, false)
                 .setSelectOptions(0, 0, 0)  //default options
-                .setOutSideCancelable(false)//dismiss， default true*/
+                .setOutSideCancelable(false)//dismiss， default true
                 .build();
 
         pvOptions.setPicker(options1Items, options2Items, options3Items);
