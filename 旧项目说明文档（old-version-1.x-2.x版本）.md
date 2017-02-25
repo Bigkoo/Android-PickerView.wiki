@@ -24,7 +24,7 @@ PickerView (2.x系列)
 
 ## Demo 使用代码示例
 
-## [戳我查看](https://github.com/Bigkoo/Android-PickerView/blob/V2.x/app/src/main/java/com/bigkoo/pickerviewdemo/MainActivity.java)
+### [戳我查看代码](https://github.com/Bigkoo/Android-PickerView/blob/V2.x/app/src/main/java/com/bigkoo/pickerviewdemo/MainActivity.java)
 
 
 
