@@ -1,14 +1,18 @@
 # Android-PickerView
 
+# How to use
 
 
+## 1.Add the dependency：
 
-### Dependencies：
+### Gradle
+
 ```java
 compile 'com.contrarywind:Android-PickerView:3.0.3'
 ```
 OR
 ### Maven：
+
 ```java
 <dependency> 
 <groupId>com.contrarywind</groupId> 
@@ -17,7 +21,9 @@ OR
 <type>pom</type>
 </dependency>
 ```
-## Sample usage：
+
+
+## 2.Add the following code in your Activity：
 
 ```java
 //TimePicker
@@ -46,7 +52,12 @@ OR
  pvOptions.setPicker(options1Items, options2Items, options3Items);
  pvOptions.show(); 
 ```
-## Customize：
+## Just so easy ~
+
+
+If the default style does not suit your taste, You can also customize attributes to apply 
+
+## Customize Useage：
 ```java
  pvTime = new TimePickerView.Builder(this, new TimePickerView.OnTimeSelectListener() {
             @Override
@@ -106,7 +117,7 @@ pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptions
 ```
 
 
-# Here is complete usage link
+# If there is still doubt about you, pelase refer to the Demo code
 [MainActivity.java](https://github.com/Bigkoo/Android-PickerView/blob/master/app/src/main/java/com/bigkoo/pickerviewdemo/MainActivity.java)
 
 
