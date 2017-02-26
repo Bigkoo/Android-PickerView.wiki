@@ -117,8 +117,8 @@ pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptions
 ```
 
 
-# If there is still doubt about you, pelase refer to the Demo code
-[MainActivity.java](https://github.com/Bigkoo/Android-PickerView/blob/master/app/src/main/java/com/bigkoo/pickerviewdemo/MainActivity.java)
+## If there is still doubt about you, pelase refer to the Demo code， or New Issue to me
+###  [MainActivity.java](https://github.com/Bigkoo/Android-PickerView/blob/master/app/src/main/java/com/bigkoo/pickerviewdemo/MainActivity.java)
 
 
 
