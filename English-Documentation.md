@@ -71,15 +71,15 @@ If the default style does not suit your taste, You can also customize attributes
                 .setContentSize(18)
                 .setTitleSize(20)
                 .setTitleText("Title")
-                .setOutSideCancelable(false)// default true
-                .isCyclic(true)// default false
+                .setOutSideCancelable(false)// default is true
+                .isCyclic(true)// default is false
                 .setTitleColor(Color.BLACK)
                 .setSubmitColor(Color.BLUE)
                 .setCancelColor(Color.BLUE)
-                .setTitleBgColor(0xFF333333)//Night mode
-                .setBgColor(0xFF000000)//Night mode
+                .setTitleBgColor(0xFF666666)//Night mode
+                .setBgColor(0xFF333333)//Night mode
                 .setRange(calendar.get(Calendar.YEAR) - 20, calendar.get(Calendar.YEAR) + 20)//default 1900-2100 years 
-                .setDate(new Date())// default system
+                .setDate(new Date())// default is System time
                 .setLabel("year","month","day","hours","mins","seconds")
                 .build();
 ```
@@ -110,7 +110,7 @@ pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptions
                 .setLabels("province", "city", "district")
                 .setCyclic(false, false, false)
                 .setSelectOptions(0, 0, 0)  //default options
-                .setOutSideCancelable(false)//dismiss， default true
+                .setOutSideCancelable(false)//dismiss， default is true
                 .build();
 
         pvOptions.setPicker(options1Items, options2Items, options3Items);
