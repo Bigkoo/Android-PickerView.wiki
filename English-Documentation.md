@@ -8,7 +8,7 @@
 ### Gradle
 
 ```java
-compile 'com.contrarywind:Android-PickerView:3.0.4'
+compile 'com.contrarywind:Android-PickerView:3.0.5'
 ```
 OR
 ### Maven：
@@ -17,7 +17,7 @@ OR
 <dependency> 
 <groupId>com.contrarywind</groupId> 
 <artifactId>Android-PickerView</artifactId>
-<version>3.0.4</version>
+<version>3.0.5</version>
 <type>pom</type>
 </dependency>
 ```
