@@ -18,7 +18,7 @@
 |**OptionsPicker**|||||
 |setCyclic(boolean cyclic1,boolean cyclic2,boolean cyclic3)|OptionsPicker|linkage|V3.0.1
 |setSelectOptions(int option1, int option2, int option3)|OptionsPicker|default option|V3.0.1
-|setLinkage(boolean linkage)|OptionsPicker|Linkage|V3.0.1
+|setLinkage(boolean linkage)|OptionsPicker|default is true|V3.0.1
 |---|---|---|---|---|
 |**Text**|||||
 |setSubmitText(String Str_Submit)|TimePicker&OptionsPicker|Submit button text|V3.0.1
