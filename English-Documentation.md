@@ -6,7 +6,7 @@
 |Builder(Context context, OnTimeSelectListener listener)|TimePicker&OptionsPicker|Construction method of builder|V3.0.1
 |build()|TimePicker&OptionsPicker|return object|V3.0.1
 |setOutSideCancelable(boolean cancelable)|TimePicker&OptionsPicker|Click the outside to dismiss|V3.0.1
-|setDividerType(WheelView.DividerType dividerType)|TimePicker&OptionsPicker|Support FILL and WARP|V3.0.6
+|setDividerType(WheelView.DividerType dividerType)|TimePicker&OptionsPicker|Support FILL and WRAP|V3.0.6
 |isDialog(boolean isDialog)|TimePicker&OptionsPicker|Dialog mode, default is false|V3.0.6
 |---|---|---|---|---|
 |**TimePicker**|||||
