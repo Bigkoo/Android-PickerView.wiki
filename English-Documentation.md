@@ -8,6 +8,7 @@
 |setOutSideCancelable(boolean cancelable)|TimePicker&OptionsPicker|Click the outside to dismiss|V3.0.1
 |setDividerType(WheelView.DividerType dividerType)|TimePicker&OptionsPicker|Support FILL and WRAP|V3.0.6
 |isDialog(boolean isDialog)|TimePicker&OptionsPicker|Dialog mode, default is false|V3.0.6
+|setLayoutRes(int res, CustomListener customListener)|TimePicker&OptionsPicker|CustomLayoutRes，need add WheelView to the custom layout, otherwise will report null pointer exception, please refer to the demo|V3.0.7
 |---|---|---|---|---|
 |**TimePicker**|||||
 |setType(TimePickerView.Type type)|TimePicker|Support six modes|V3.0.1
