@@ -52,20 +52,8 @@
 ### Gradle
 
 ```java
-compile 'com.contrarywind:Android-PickerView:3.0.7'
+compile 'com.contrarywind:Android-PickerView:3.0.8'
 ```
-OR
-### Maven：
-
-```java
-<dependency> 
-<groupId>com.contrarywind</groupId> 
-<artifactId>Android-PickerView</artifactId>
-<version>3.0.7</version>
-<type>pom</type>
-</dependency>
-```
-
 
 ## 2.Add the following code in your Activity：
 
@@ -99,7 +87,8 @@ OR
 ## Just so easy ~
 
 
-If the default style does not suit your taste, You can also customize attributes to apply 
+
+If the default style does not meet your expectations, You can also customize attributes to apply 
 
 ## Customize Useage：
 ```java
