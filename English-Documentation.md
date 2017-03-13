@@ -52,7 +52,7 @@
 ### Gradle
 
 ```java
-compile 'com.contrarywind:Android-PickerView:3.0.8'
+compile 'com.contrarywind:Android-PickerView:3.0.9'
 ```
 
 ## 2.Add the following code in your Activity：
