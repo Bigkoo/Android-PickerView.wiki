@@ -1,4 +1,25 @@
 
+
+## Introduction
+
+This is a library for android developer to pick date or options like IOS system WheelView widget.
+and support for the linkage, dialog . It's very easy to use , and you also can customize layout, which make it very customizable.
+
+
+* there are two options for timing and options
+
+* optionsPicker supports three levels of linkage
+
+* timePicker support selection date range
+
+* support "year, month, day, hour, minute, second", "provincial, city, district" and other options of the unit (label) show or hide and customize label.
+
+* supports custom text, color, text size, etc.
+
+* If Item text length is too long, it will be adapted to the length of the Item to avoid the problem of incomplete display
+
+
+
 # How to use
 
 
