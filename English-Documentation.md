@@ -52,7 +52,7 @@
 ### Gradle
 
 ```java
-compile 'com.contrarywind:Android-PickerView:3.0.9'
+compile 'com.contrarywind:Android-PickerView:3.1.0'
 ```
 
 ## 2.Add the following code in your Activity：
@@ -112,7 +112,8 @@ If the default style does not meet your expectations, You can also customize att
                 .setTitleBgColor(0xFF666666)//Night mode
                 .setBgColor(0xFF333333)//Night mode
                 .setRange(calendar.get(Calendar.YEAR) - 20, calendar.get(Calendar.YEAR) + 20)//default 1900-2100 years 
-                .setDate(new Date())// default is System time
+                .setDate(selectedDate)// default is System time
+                .setRangDate(startDate,endDate)
                 .setLabel("year","month","day","hours","mins","seconds")
                 .build();
 ```
