@@ -137,7 +137,9 @@ pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptions
 ## Customize Layout：
 ```java
   private void initCustomTimePicker() {
-        //be careful：In the custom layout， the layout of the ID for optionspicker or TimePicker and its child widget must not be modified, otherwise  will be reported NullPointerException
+        // be careful：In the custom layout， the layout of the ID for optionspicker 
+        // or TimePicker and its child widget must not be modified, 
+        // otherwise  will be reported NullPointerException
         // Please refer to the two custom layouts in demo 
 
         Calendar selectedDate = Calendar.getInstance();//System current time
