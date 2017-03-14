@@ -81,6 +81,9 @@ compile 'com.contrarywind:Android-PickerView:3.1.0'
                 tvOptions.setText(tx);
             }
         }).build();
+
+ //pvOptions.setPicker(options1Items);
+ //pvOptions.setPicker(options1Items, options2Items);
  pvOptions.setPicker(options1Items, options2Items, options3Items);
  pvOptions.show(); 
 ```
