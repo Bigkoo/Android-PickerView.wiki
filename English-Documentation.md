@@ -92,6 +92,12 @@ If the default style does not meet your expectations, You can also customize att
 
 ## Customize Useage：
 ```java
+ Calendar selectedDate = Calendar.getInstance();
+ Calendar startDate = Calendar.getInstance();
+ startDate.set(2013,1,1);
+ Calendar endDate = Calendar.getInstance();
+ endDate.set(2020,1,1);
+
  pvTime = new TimePickerView.Builder(this, new TimePickerView.OnTimeSelectListener() {
             @Override
             public void onTimeSelect(Date date,View v) {//Callback
