@@ -134,7 +134,7 @@ pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptions
 
         pvOptions.setPicker(options1Items, options2Items, options3Items);
 ```
-
+## Customize Layout：
 ```java
   private void initCustomTimePicker() {
         //be careful：In the custom layout， the layout of the ID for optionspicker or TimePicker and its child widget must not be modified, otherwise  will be reported NullPointerException
@@ -145,10 +145,10 @@ pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptions
         startDate.set(2013,1,23);
         Calendar endDate = Calendar.getInstance();
         endDate.set(2019,2,28);
-        //时间选择器 ，自定义布局
+       
         pvCustomTime = new TimePickerView.Builder(this, new TimePickerView.OnTimeSelectListener() {
             @Override
-            public void onTimeSelect(Date date, View v) {//选中事件回调
+            public void onTimeSelect(Date date, View v) {//call back
                 btn_CustomTime.setText(getTime(date));
             }
         })      .setType(TimePickerView.Type.YEAR_MONTH_DAY)
