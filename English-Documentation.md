@@ -135,6 +135,49 @@ pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptions
         pvOptions.setPicker(options1Items, options2Items, options3Items);
 ```
 
+```java
+  private void initCustomTimePicker() {
+        //be careful：In the custom layout， the layout of the ID for optionspicker or TimePicker and its child widget must not be modified, otherwise  will be reported NullPointerException
+        // Please refer to the two custom layouts in demo 
+
+        Calendar selectedDate = Calendar.getInstance();//System current time
+        Calendar startDate = Calendar.getInstance();
+        startDate.set(2013,1,23);
+        Calendar endDate = Calendar.getInstance();
+        endDate.set(2019,2,28);
+        //时间选择器 ，自定义布局
+        pvCustomTime = new TimePickerView.Builder(this, new TimePickerView.OnTimeSelectListener() {
+            @Override
+            public void onTimeSelect(Date date, View v) {//选中事件回调
+                btn_CustomTime.setText(getTime(date));
+            }
+        })      .setType(TimePickerView.Type.YEAR_MONTH_DAY)
+                .setDate(selectedDate)
+                .setRangDate(startDate,endDate)
+                .setLayoutRes(R.layout.pickerview_custom_time, new CustomListener() {
+
+                    @Override
+                    public void customLayout(View v) {
+                        final TextView tvSubmit = (TextView) v.findViewById(R.id.tv_finish);
+                        ImageView ivCancel = (ImageView) v.findViewById(R.id.iv_cancel);
+                        tvSubmit.setOnClickListener(new View.OnClickListener() {
+                            @Override
+                            public void onClick(View v) {
+                                pvCustomTime.returnData(tvSubmit);
+                            }
+                        });
+                        ivCancel.setOnClickListener(new View.OnClickListener() {
+                            @Override
+                            public void onClick(View v) {
+                                pvCustomTime.dismiss();
+                            }
+                        });
+                    }
+                })
+                .setDividerColor(Color.BLACK)
+                .build();
+    }
+```
 
 ## If there is still doubt about you, pelase refer to the Demo code， or [New Issue](https://github.com/Bigkoo/Android-PickerView/issues) to me
 
