@@ -6,7 +6,7 @@ This is a library for android to pick date or options like IOS system WheelView 
 and support for the linkage, dialog . It's very easy to use , and you also can customize layout, which make it very customizable.
 
 
-* there are two options call OptionsPickerView and TimePickerView
+* there are two options called OptionsPickerView and TimePickerView
 
 * OptionsPickerView supports three levels of linkage
 
