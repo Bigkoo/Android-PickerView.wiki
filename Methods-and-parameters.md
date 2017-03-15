@@ -7,26 +7,26 @@
 |setDividerType(WheelView.DividerType dividerType)|TimePicker&OptionsPicker|Support FILL and WRAP|V3.0.6
 |isDialog(boolean isDialog)|TimePicker&OptionsPicker|Dialog mode, default is false|V3.0.6
 |setLayoutRes(int res, CustomListener customListener)|TimePicker&OptionsPicker|CustomLayoutRes，need add WheelView to the custom layout, otherwise will report null pointer exception, please refer to the demo|V3.0.7
-|---|---|---|---|---|
-|**TimePicker**|||||
+|---|---|---|---|
+|**TimePicker**||||
 |setType(TimePickerView.Type type)|TimePicker|Support six modes|V3.0.1
 |gravity(int gravity)|TimePicker|default is center|V3.0.1
 |setDate(Date date)|TimePicker|default is system date|V3.0.1
 |setRange(int startYear,int endYear)|TimePicker|startYears and endYears|V3.0.1
 |setLabel(String label_year, String label_month, String label_day, String label_hours, String label_mins, String label_seconds)|TimePicker|Label content ,you can set null or "" to hide it|V3.0.2
 |isCyclic(boolean cyclic)|TimePicker|default is true|V3.0.1
-|---|---|---|---|---|
-|**OptionsPicker**|||||
+|---|---|---|---|
+|**OptionsPicker**||||
 |setCyclic(boolean cyclic1,boolean cyclic2,boolean cyclic3)|OptionsPicker|linkage|V3.0.1
 |setSelectOptions(int option1, int option2, int option3)|OptionsPicker|default option|V3.0.1
 |setLinkage(boolean linkage)|OptionsPicker|default is true|V3.0.1
-|---|---|---|---|---|
-|**Text**|||||
+|---|---|---|---|
+|**Text**||||
 |setSubmitText(String Str_Submit)|TimePicker&OptionsPicker|Submit button text|V3.0.1
 |setCancelText(String Str_Cancel)|TimePicker&OptionsPicker|Cancel button text|V3.0.1
 |setTitleText(String Str_Title)|TimePicker&OptionsPicker|Title Text|V3.0.1
-|---|---|---|---|---|
-|**Color**|||||
+|---|---|---|---|
+|**Color**||||
 |setSubmitColor(int Color_Submit)|TimePicker&OptionsPicker|Submit button text color|V3.0.1
 |setCancelColor(int Color_Cancel)|TimePicker&OptionsPicker|Cancel button text color|V3.0.1
 |setTitleColor(int Color_Title)|TimePicker&OptionsPicker|Title text color|V3.0.1
