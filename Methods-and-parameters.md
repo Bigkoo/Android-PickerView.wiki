@@ -35,7 +35,7 @@
 |setDividerColor(int dividerColor)|TimePicker&OptionsPicker|divider color|V3.0.4
 |setTextColorCenter(int textColorCenter)|TimePicker&OptionsPicker|the selected item text color|V3.0.4
 |setTextColorOut(int textColorOut)|TimePicker&OptionsPicker|unselected item text color|V3.0.4
-|---|---|---|---|---|
+|---|---|---|---|
 |**Size**|||||
 |setSubCalSize(int Size_Submit_Cancel)|TimePicker&OptionsPicker|Submit and cancel button textSize|V3.0.1
 |setTitleSize(int Size_Title)|TimePicker&OptionsPicker|the titleSize|V3.0.1
