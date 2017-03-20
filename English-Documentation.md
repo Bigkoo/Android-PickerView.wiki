@@ -28,7 +28,7 @@ and support for the linkage, dialog . It's very easy to use , and you also can c
 ### Gradle
 
 ```java
-compile 'com.contrarywind:Android-PickerView:3.1.0'
+compile 'com.contrarywind:Android-PickerView:3.1.2'
 ```
 
 ## 2.Add the following code in your Activity：
