@@ -7,6 +7,8 @@
 |setDividerType(WheelView.DividerType dividerType)|TimePicker&OptionsPicker|Support FILL and WRAP|V3.0.6
 |isDialog(boolean isDialog)|TimePicker&OptionsPicker|Dialog mode, default is false|V3.0.6
 |setLayoutRes(int res, CustomListener customListener)|TimePicker&OptionsPicker|CustomLayoutRes，need add WheelView to the custom layout, otherwise will report null pointer exception, please refer to the demo|V3.0.7
+|show()|TimePicker&OptionsPicker|It is used to show Picker|V3.0.1
+|show(View v)|TimePicker&OptionsPicker|Need add view parameters,The view parameter will passed to the callback method|V3.2.1
 |---|---|---|---|
 |**TimePicker**||||
 |setType(TimePickerView.Type type)|TimePicker|Support six modes|V3.0.1
@@ -21,6 +23,7 @@
 |setSelectOptions(int option1, int option2, int option3)|OptionsPicker|default option|V3.0.1
 |setLinkage(boolean linkage)|OptionsPicker|default is true|V3.0.1
 |setTypeface(Typeface font)|OptionsPicker|Several system font styles|V3.1.2
+|setNPicker(List<T> Items1, List<T> Items2, List<T> Items3)|OptionsPicker|Non linkage data calls this method to add a data source|V3.2.1
 |---|---|---|---|
 |**Text**||||
 |setSubmitText(String Str_Submit)|TimePicker&OptionsPicker|Submit button text|V3.0.1
