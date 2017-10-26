@@ -6,6 +6,8 @@
 
 ### 中文
 
+[首页]( https://github.com/Bigkoo/Android-PickerView/wiki)
+
 #### 3.x版
 [中文说明文档（3.x版）](https://github.com/Bigkoo/Android-PickerView/wiki/%E4%B8%AD%E6%96%87%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3%EF%BC%883.x%E7%89%88%EF%BC%89)
 
