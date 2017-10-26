@@ -1,9 +1,8 @@
 ### English
 
 [English Document](https://github.com/Bigkoo/Android-PickerView/wiki/English-Documentation)
-[API](https://github.com/Bigkoo/Android-PickerView/wiki/Methods-and-parameters)
 
----
+[API](https://github.com/Bigkoo/Android-PickerView/wiki/Methods-and-parameters)
 
 ### 中文
 
