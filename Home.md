@@ -41,6 +41,9 @@ Android-PickerView是一款仿iOS的PickerView控件，带有3D圆弧效果，�
 ```
 OptionsPickerView 以及 TimePickerView  可参考说明文档 或 demo里的示例。
 
+
+#### [常见问题->](https://github.com/Bigkoo/Android-PickerView/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+
 #### [说明文档 3.x版 ->](https://github.com/Bigkoo/Android-PickerView/wiki/%E4%B8%AD%E6%96%87%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3%EF%BC%883.x%E7%89%88%EF%BC%89)
 
 #### [3.x版本示例代码 ->](https://github.com/Bigkoo/Android-PickerView/blob/master/app/src/main/java/com/bigkoo/pickerviewdemo/MainActivity.java)
@@ -49,6 +52,8 @@ OptionsPickerView 以及 TimePickerView  可参考说明文档 或 demo里的示
 </br>
 
 #### 农历请移步该分支：[lunar3.x](https://github.com/Bigkoo/Android-PickerView/tree/lunar3.x) ，后续4.x版本会上传到Jcenter库，目前若有需要请通过Module引入。
+
+
 
 
 
