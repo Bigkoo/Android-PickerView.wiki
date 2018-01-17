@@ -24,7 +24,7 @@
 |setSelectOptions(int option1, int option2, int option3)|OptionsPicker|default option|V3.0.1
 |setLinkage(boolean linkage)|OptionsPicker|default is true|V3.0.1
 |setTypeface(Typeface font)|OptionsPicker|Several system font styles|V3.1.2
-|setNPicker(List<T> Items1, List<T> Items2, List<T> Items3)|OptionsPicker|Non linkage data calls this method to add a data source|V3.2.1
+|setNPicker(List<T> Items1, List<T> Items2, List<T> Items3)|OptionsPicker|Calls this method to add Non linkage data source|V3.2.1
 |---|---|---|---|
 |**Text**||||
 |setSubmitText(String Str_Submit)|TimePicker&OptionsPicker|Submit button text|V3.0.1
