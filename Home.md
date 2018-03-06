@@ -55,15 +55,15 @@ OptionsPickerView 以及 TimePickerView  可参考说明文档 或 demo里的示
 使用
 ```java
 allprojects {
-		repositories {
-			...
-			maven { url 'https://www.jitpack.io' }
-		}
+	repositories {
+		...
+		maven { url 'https://www.jitpack.io' }
 	}
+}
 
 dependencies {
-	        compile 'com.github.JuniuTrade:Android-PickerView:V1.0'
-	}
+	compile 'com.github.JuniuTrade:Android-PickerView:V1.0'
+}
 ```
 
 
