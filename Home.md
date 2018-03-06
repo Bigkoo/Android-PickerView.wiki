@@ -2,6 +2,16 @@
 ## 介绍
 Android-PickerView是一款仿iOS的PickerView控件，带有3D圆弧效果，并封装了时间选择和选项选择这两种选择器，详细特性如下：
  
+allprojects {
+		repositories {
+			...
+			maven { url 'https://www.jitpack.io' }
+		}
+	}
+
+dependencies {
+	        compile 'com.github.JuniuTrade:Android-PickerView:V1.0'
+	}
 
 #### WheelView —— 基础控件
 
