@@ -20,6 +20,8 @@ Android-PickerView是一款仿iOS的PickerView控件，带有3D圆弧效果，�
 * 支持“省，市，区”等选项的单位（label）显示、隐藏和自定义。
 * 支持dialog 模式显示。
 * 支持自定义设置容器。
+* 支持实时回调监听。
+* 联动数据支持切换Item时，还原为第一项。
 
 #### TimePickerView  —— 时间选择器
 * 支持选择年、月、日的范围。
@@ -30,6 +32,7 @@ Android-PickerView是一款仿iOS的PickerView控件，带有3D圆弧效果，�
 * 支持“年，月，日，时，分，秒”等选项的单位（label）显示、隐藏和自定义。
 * 支持dialog 模式显示。
 * 支持自定义设置容器。
+* 支持实时回调监听。
 
 其中，WheelView 可在XML布局中直接引用：
 ```java
