@@ -36,8 +36,8 @@ Android-PickerView是一款仿iOS的PickerView控件，带有3D圆弧效果，�
 
 其中，WheelView 可在XML布局中直接引用：
 ```java
-<com.bigkoo.pickerview.lib.WheelView
-            android:id="@+id/wv_options"
+ <com.contrarywind.view.WheelView
+            android:id="@+id/wheelview"
             android:layout_width="match_parent"
             android:layout_height="wrap_content" />
 ```
