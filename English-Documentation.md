@@ -28,14 +28,14 @@ and support for the linkage, dialog . It's very easy to use , and you also can c
 ### Gradle
 
 ```java
-compile 'com.contrarywind:Android-PickerView:3.2.5'
+compile 'com.contrarywind:Android-PickerView:4.0.2'
 ```
 
-## 2.Add the following code in your Activity：
+## 2.Add the following code in your project：
 
 ```java
 //TimePicker
- pvTime = new TimePickerView.Builder(this, new TimePickerView.OnTimeSelectListener() {
+ pvTime = new TimePickerBuilder(this, new OnTimeSelectListener() {
             @Override
             public void onTimeSelect(Date date,View v) {//Callback
                 tvTime.setText(getTime(date));
@@ -47,7 +47,7 @@ compile 'com.contrarywind:Android-PickerView:3.2.5'
 
 ```java
 //OptionsPicker
- pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptionsSelectListener() {
+ pvOptions = new  OptionsPickerBuilder(this, new OnOptionsSelectListener() {
             @Override
             public void onOptionsSelect(int options1, int option2, int options3 ,View v) {
                 ////Callback
@@ -77,7 +77,7 @@ If the default style does not meet your expectations, You can also customize att
  Calendar endDate = Calendar.getInstance();
  endDate.set(2020,1,1);
 
- pvTime = new TimePickerView.Builder(this, new TimePickerView.OnTimeSelectListener() {
+ pvTime = new TimePickerBuilder(this, new OnTimeSelectListener() {
             @Override
             public void onTimeSelect(Date date,View v) {//Callback
                 tvTime.setText(getTime(date));
@@ -104,7 +104,7 @@ If the default style does not meet your expectations, You can also customize att
 ```
 
 ```java
-pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptionsSelectListener() {
+pvOptions = new  OptionsPickerBuilder(this, new OnOptionsSelectListener() {
             @Override
             public void onOptionsSelect(int options1, int option2, int options3 ,View v) {
                 ////Callback
@@ -148,7 +148,7 @@ pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptions
         Calendar endDate = Calendar.getInstance();
         endDate.set(2019,2,28);
        
-        pvCustomTime = new TimePickerView.Builder(this, new TimePickerView.OnTimeSelectListener() {
+        pvCustomTime = new TimePickerBuilder(this, new OnTimeSelectListener() {
             @Override
             public void onTimeSelect(Date date, View v) {//call back
                 btn_CustomTime.setText(getTime(date));
@@ -184,7 +184,7 @@ pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptions
 ## If you do need to set the no linkage data：
 
 ```java
-pvNoLinkOptions = new OptionsPickerView.Builder(this, new OptionsPickerView.OnOptionsSelectListener() {
+pvNoLinkOptions = new OptionsPickerBuilder(this, new OnOptionsSelectListener() {
 
             @Override
             public void onOptionsSelect(int options1, int options2, int options3, View v) {
