@@ -83,7 +83,7 @@ If the default style does not meet your expectations, You can also customize att
                 tvTime.setText(getTime(date));
             }
         })
-                .setType(TimePickerView.Type.ALL)//default all
+                .setType(new boolean[]{true, true, true, false, false, false})//Year, month, day, hour, minute, second.
                 .setCancelText("Cancel")
                 .setSubmitText("Sure")
                 .setContentSize(18)
