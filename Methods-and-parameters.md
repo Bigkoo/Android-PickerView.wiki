@@ -10,6 +10,9 @@
 |setLayoutRes(int res, CustomListener customListener)|TimePicker&OptionsPicker|CustomLayoutRes，need add WheelView to the custom layout, otherwise will report null pointer exception, please refer to the demo|V3.0.7
 |show()|TimePicker&OptionsPicker|It is used to show Picker|V3.0.1
 |show(View v)|TimePicker&OptionsPicker|Need add view parameters,The view parameter will passed to the callback method|V3.2.1
+|WheelView.DividerType.CIRCLE|TimePicker&OptionsPicker| New style for selected item|V4.1.9
+|isAlphaGradient(boolean isAlphaGradient)|TimePicker&OptionsPicker| Provide method to control whether the items is gradient alpha|V4.1.9
+|setItemVisibleCount(int count)|TimePicker&OptionsPicker|Provide method to set the max visible item|V4.1.9
 |---|---|---|---|
 |**TimePicker**||||
 |setType(TimePickerView.Type type)|TimePicker|Support six modes|V3.0.1
